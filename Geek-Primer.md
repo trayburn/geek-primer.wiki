@@ -9,4 +9,4 @@ Because there are so many people in the highly technical set that are fans of ge
 From this concept was born the Geek Primer, a wiki dedicated to basic top level knowledge of the world of geeks.  While reading this whole wiki would be exhaustive, I might recommend the following as good places to start.
 
 1. Search using the tools here for some phrase (perhaps 'Tardis') and see what comes up.
-1. Use one of our cultivated [important areas|important-areas] lists, which can direct you to major works of Science Fiction, Comic Books, Movies, Television, and the like.
+1. Use one of our cultivated [[important areas]] lists, which can direct you to major works of Science Fiction, Comic Books, Movies, Television, and the like.
